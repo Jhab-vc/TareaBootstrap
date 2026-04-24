@@ -1,0 +1,66 @@
+/* SECTION ACORDEON */
+
+.acordeon {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+
+/* SECTION HISTORIA */
+
+.historia {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+
+.imgDeHistoria {
+    filter: brightness(100%);
+}
+
+.lead {
+    color: #fff;
+}
+
+/* SECTION HISTORIA INTERNACIONAL */
+
+.historiaInternacional {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+
+.lead {
+    color: #fff;
+}
+
+
+/* SECTION FECHAS CLAVE */
+
+.fechasClave {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+
+.table {
+    color: #fff;
+}
+
+
+
+/* SECTION DOCUMENTOS HISTORICOS */
+
+.docHistoricos {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+
+.pDocHis {
+    color: #fff;
+    display: flex;
+    justify-content: center;
+}
+
+/* SECTION MODALES */
+
+.modales {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}

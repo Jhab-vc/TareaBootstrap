@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derechos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-3.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html">1 de Mayo</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/historia.html">Historia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="../pags/derechos-laborales.html">Derechos Laborales</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/galeria.html">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/personajes-bolivianos.html">Personajes Bolivianos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/feriado-en-bolivia.html">Feriado en Bolivia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Más...
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li>
+                                    <a class="dropdown-item" href="#">Por: Jhabneely Vargas Condori
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!--  TABLA DE DERECHOS POR PAÍS -->
+        <section class="derechosPais">
+            <div class="titulo-section">
+                <h1 class="titulo">Tabla de derechos por país</h1>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>País</th>
+                            <th>Vacaciones pagadas</th>
+                            <th>Aguinaldo</th>
+                            <th>Seguro social</th>
+                            <th>Libertad sindical</th>
+                            <th>Jornada laboral</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Bolivia</strong></td>
+                            <td>15 días</td>
+                            <td>Sí (doble aguinaldo)</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>48 horas</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Argentina</strong></td>
+                            <td>14 días</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>48 horas</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Chile</strong></td>
+                            <td>15 días</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>45 horas</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Perú</strong></td>
+                            <td>30 días</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>48 horas</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Colombia</strong></td>
+                            <td>15 días</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>48 horas</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ACORDEÓN DE DERECHOS LABORALES -->
+        <section class="derechosLaborales">
+            <div class="titulo-section">
+                <h1 class="titulo">Explicación de cada derecho laboral</h1>
+            </div>
+            <div class="accordion" id="acordionDerechos">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#derecho1">
+                            Derecho a vacaciones pagadas
+                        </button>
+                    </h2>
+                    <div id="derecho1" class="accordion-collapse collapse show" data-bs-parent="#acordionDerechos">
+                        <div class="accordion-body">
+                            En Bolivia, todo trabajador tiene derecho a <strong>15 días hábiles de vacaciones</strong> por año trabajado, pagadas antes del descanso. Este derecho está reconocido en el <strong>Artículo 46 de la Constitución</strong> y en el Código de Trabajo.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#derecho2">
+                            Derecho al aguinaldo
+                        </button>
+                    </h2>
+                    <div id="derecho2" class="accordion-collapse collapse" data-bs-parent="#acordionDerechos">
+                        <div class="accordion-body">
+                            El aguinaldo es un beneficio obligatorio pagado en diciembre. Bolivia tiene el <strong>doble aguinaldo</strong> (el segundo por crecimiento económico), aprobado en 2013 mediante la Ley 317.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#derecho3">
+                            Derecho a seguro social de salud
+                        </button>
+                    </h2>
+                    <div id="derecho3" class="accordion-collapse collapse" data-bs-parent="#acordionDerechos">
+                        <div class="accordion-body">
+                            El seguro social cubre atención médica, maternidad, riesgos profesionales y pensiones. Administrado por la <strong>Caja Nacional de Salud (CNS)</strong> y otras cajas sectoriales.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#derecho4">
+                            Libertad sindical
+                        </button>
+                    </h2>
+                    <div id="derecho4" class="accordion-collapse collapse" data-bs-parent="#acordionDerechos">
+                        <div class="accordion-body">
+                            Los trabajadores tienen derecho a <strong>organizarse en sindicatos</strong> y a la <strong>negociación colectiva</strong>. La Central Obrera Boliviana (COB) es la principal central sindical del país.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#derecho5">
+                            Jornada laboral máxima
+                        </button>
+                    </h2>
+                    <div id="derecho5" class="accordion-collapse collapse" data-bs-parent="#acordionDerechos">
+                        <div class="accordion-body">
+                            La jornada ordinaria es de <strong>8 horas diarias y 48 horas semanales</strong>. Horas extras se pagan con recargo del 25% (horas diurnas) y 75% (nocturnas), según el Código de Trabajo.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  CARDS DE CASOS REALES -->
+        <section class="casosReales">
+            <div class="titulo-section">
+                <h1 class="titulo">Casos reales de vulneración de derechos</h1>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 col-lg-2_4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Caso: Trabajo forzoso</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Bolivia - 2023</h6>
+                            <p class="card-text">Comunidad indígena de Chaco denunció trabajo forzoso en haciendas. OIT emitió recomendaciones al Estado.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2_4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Caso: Despido injustificado</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">La Paz - 2024</h6>
+                            <p class="card-text">Trabajadores de fábrica textil despedidos por formar un sindicato. Ministerio de Trabajo ordenó su restitución.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2_4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Caso: Negación de seguro social</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Santa Cruz - 2022</h6>
+                            <p class="card-text">Empleadores de agroindustria negaban inscripción a la CNS. Multa y regularización forzada.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2_4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Caso: Trabajo infantil</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Potosí - 2023</h6>
+                            <p class="card-text">Niños en minería cooperativizada. Programa "Niños sin Minas" rescató a 150 menores.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2_4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Caso: Acoso laboral</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Cochabamba - 2024</h6>
+                            <p class="card-text">Gerente sancionado por acoso psicológico. Indemnización a 8 trabajadores afectados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  LISTA DE ORGANIZACIONES -->
+        <section class="listaOrganizaciones">
+            <div class="titulo-section">
+                <h1 class="titulo">Organizaciones que defienden derechos laborales</h1>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="list-group">
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h5 class="mb-1">Central Obrera Boliviana (COB)</h5>
+                                <small>Fundada 1952</small>
+                            </div>
+                            <p class="mb-1">Principal central sindical de Bolivia, líder en luchas históricas como la Revolución de 1952.</p>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h5 class="mb-1">Organización Internacional del Trabajo (OIT)</h5>
+                                <small>Organismo ONU</small>
+                            </div>
+                            <p class="mb-1">Establece normas internacionales del trabajo. Bolivia es miembro desde 1919.</p>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h5 class="mb-1">Federación Sindical de Trabajadores Mineros de Bolivia (FSTMB)</h5>
+                                <small>Fundada 1944</small>
+                            </div>
+                            <p class="mb-1">Sindicato minero emblemático, impulsor del "Pulso obrero" y la democracia sindical.</p>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h5 class="mb-1">Central de Trabajadores de la Amazonía (CTA)</h5>
+                                <small>Regional</small>
+                            </div>
+                            <p class="mb-1">Defiende derechos de trabajadores castañeros, indígenas y agroindustriales.</p>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h5 class="mb-1">Confederación de Jubilados de Bolivia</h5>
+                                <small>Ley 065</small>
+                            </div>
+                            <p class="mb-1">Vela por derechos de adultos mayores y pensiones dignas.</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOTONES Y MODALES CON ARTÍCULOS LEGALES -->
+        <section class="articulosLegales">
+            <div class="titulo-section">
+                <h1 class="titulo">Consulta artículos de la Constitución</h1>
+            </div>
+            <div class="row justify-content-center g-3">
+                <div class="col-auto">
+                    <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalArt46">
+                        Art. 46
+                    </button>
+                </div>
+                <div class="col-auto">
+                    <button type="button" class="btn btn-secondary btn-lg" data-bs-toggle="modal" data-bs-target="#modalArt48">
+                        Art. 48
+                    </button>
+                </div>
+                <div class="col-auto">
+                    <button type="button" class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#modalArt49">
+                        Art. 49
+                    </button>
+                </div>
+                <div class="col-auto">
+                    <button type="button" class="btn btn-danger btn-lg" data-bs-toggle="modal" data-bs-target="#modalArt53">
+                        Art. 53
+                    </button>
+                </div>
+                <div class="col-auto">
+                    <button type="button" class="btn btn-warning btn-lg" data-bs-toggle="modal" data-bs-target="#modalArt54">
+                        Art. 54
+                    </button>
+                </div>
+            </div>
+
+            <!-- Modal 1: Artículo 46 -->
+            <div class="modal fade" id="modalArt46" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-primary text-white">
+                            <h5 class="modal-title">Constitución Política del Estado - Artículo 46</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>Toda persona tiene derecho a:</p>
+                            <ul>
+                                <li>Trabajo digno con seguridad social e higiene.</li>
+                                <li>Una fuente laboral estable, justa y bien remunerada.</li>
+                                <li>La inamovilidad laboral.</li>
+                                <li>La nivelación de salarios por género.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2: Artículo 48 -->
+            <div class="modal fade" id="modalArt48" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-secondary text-white">
+                            <h5 class="modal-title">Constitución Política del Estado - Artículo 48</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>Se reconoce la estabilidad laboral como derecho. La ley determinará las condiciones para la inamovilidad laboral por razones de maternidad, enfermedad, discapacidad y otras.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3: Artículo 49 -->
+            <div class="modal fade" id="modalArt49" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-success text-white">
+                            <h5 class="modal-title">Constitución Política del Estado - Artículo 49</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>Se garantiza la libre asociación sindical. El Estado respetará el patrimonio y el principio de unidad sindical.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 4: Artículo 53 -->
+            <div class="modal fade" id="modalArt53" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-danger text-white">
+                            <h5 class="modal-title">Constitución Política del Estado - Artículo 53</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>Se garantiza el derecho a la negociación colectiva. El Estado fomentará el diálogo y la concertación entre trabajadores y empleadores.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 5: Artículo 54 -->
+            <div class="modal fade" id="modalArt54" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header bg-warning text-dark">
+                            <h5 class="modal-title">Constitución Política del Estado - Artículo 54</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>Se reconoce el derecho de los trabajadores a la huelga como medio de defensa de sus derechos, conforme a la ley.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    <footer>
+        <div class="datos-personal">
+            <p>Diseñado por: Jhabneely Vargas Condori</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>

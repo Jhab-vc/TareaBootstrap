@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derechos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-5.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html">1 de Mayo</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/historia.html">Historia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/derechos-laborales.html">Derechos Laborales</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/galeria.html">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/personajes-bolivianos.html">Personajes Bolivianos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../pags/feriado-en-bolivia.html">Feriado en Bolivia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="../pags/contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Más...
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li>
+                                    <a class="dropdown-item" href="#">Por: Jhabneely Vargas Condori
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- FORMULARIO DE CONTACTO -->
+        <section class="contenedor">
+            <div class="titulo-section">
+                <h1 class="titulo">Formulario de contacto</h1>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form class="shadow p-4 rounded bg-light">
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre completo</label>
+                            <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre completo" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo electronico</label>
+                            <input type="email" class="form-control" id="email" placeholder="tucorreo@ejemplo.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="telefono" class="form-label">Numero de telefono</label>
+                            <input type="tel" class="form-control" id="telefono" placeholder="Ej: 71234567">
+                        </div>
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto del mensaje</label>
+                            <select class="form-select" id="asunto" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="Consulta laboral">Consulta laboral</option>
+                                <option value="Denuncia de derechos">Denuncia de derechos vulnerados</option>
+                                <option value="Informacion sindical">Informacion sindical</option>
+                                <option value="Propuesta de evento">Propuesta de evento</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="5" placeholder="Escribe tu mensaje aqui..." required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg px-5">Enviar mensaje</button>
+                        </div>
+                    </form>
+                    <p class="text-muted text-center mt-3">Completa todos los campos para enviar tu consulta</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFORMACION DE SINDICATOS USANDO CARDS -->
+        <section class="contenedor">
+            <div class="titulo-section">
+                <h1 class="titulo">Informacion de contacto de sindicatos bolivianos</h1>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Central Obrera Boliviana (COB)</h5>
+                            <p class="card-text"><strong>Direccion:</strong> Calle Comercio N° 1122, Edificio COB, La Paz</p>
+                            <p class="card-text"><strong>Telefono:</strong> +591 (2) 2401234</p>
+                            <p class="card-text"><strong>Correo:</strong> secretaria@cob.org.bo</p>
+                            <p class="card-text"><strong>Horario:</strong> Lunes a Viernes 09:00 a 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Federacion Sindical de Trabajadores Mineros (FSTMB)</h5>
+                            <p class="card-text"><strong>Direccion:</strong> Av. Mineros N° 456, Zona Central, Potosi</p>
+                            <p class="card-text"><strong>Telefono:</strong> +591 (2) 6225678</p>
+                            <p class="card-text"><strong>Correo:</strong> fstmb@mineros.bo</p>
+                            <p class="card-text"><strong>Horario:</strong> Lunes a Sabado 08:00 a 17:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Confederacion de Trabajadores Fabriles de Bolivia</h5>
+                            <p class="card-text"><strong>Direccion:</strong> Calle Fabriles N° 789, Villa Fabol, La Paz</p>
+                            <p class="card-text"><strong>Telefono:</strong> +591 (2) 2876543</p>
+                            <p class="card-text"><strong>Correo:</strong> fabriles@ctfb.bo</p>
+                            <p class="card-text"><strong>Horario:</strong> Lunes a Viernes 08:30 a 17:30</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Confederacion Sindical Unica de Trabajadores Campesinos (CSUTCB)</h5>
+                            <p class="card-text"><strong>Direccion:</strong> Av. Campesino N° 321, Zona Sur, La Paz</p>
+                            <p class="card-text"><strong>Telefono:</strong> +591 (2) 2789012</p>
+                            <p class="card-text"><strong>Correo:</strong> csutcb@campesinos.bo</p>
+                            <p class="card-text"><strong>Horario:</strong> Lunes a Viernes 08:00 a 16:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Central de Trabajadores de la Amazonia Boliviana (CTAB)</h5>
+                            <p class="card-text"><strong>Direccion:</strong> Calle Amazonas N° 654, Barrio Central, Riberalta</p>
+                            <p class="card-text"><strong>Telefono:</strong> +591 (2) 8554321</p>
+                            <p class="card-text"><strong>Correo:</strong> ctab@amazonia.bo</p>
+                            <p class="card-text"><strong>Horario:</strong> Lunes a Sabado 08:00 a 14:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  PREGUNTAS FRECUENTES DE CONTACTO USANDO ACORDEON -->
+        <section class="contenedor">
+            <div class="titulo-section">
+                <h1 class="titulo">Preguntas frecuentes sobre contacto y atencion</h1>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-9">
+                    <div class="accordion" id="acordeonContacto">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Cuales son los horarios de atencion al publico
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#acordeonContacto">
+                                <div class="accordion-body">
+                                    La mayoria de los sindicatos atienden de lunes a viernes de 08:30 a 17:30 horas. La Central Obrera Boliviana (COB) extiende su atencion hasta las 18:00 horas. Los sabados solo atienden la FSTMB y la CTAB en horario reducido de 08:00 a 14:00 horas.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Se puede presentar una denuncia laboral por correo electronico
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#acordeonContacto">
+                                <div class="accordion-body">
+                                    Si, todos los sindicatos reciben denuncias por correo electronico. Debes incluir tus datos personales, nombre de la empresa, descripcion de los hechos y documentos de respaldo. La COB responde en un plazo de 48 a 72 horas laborales.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Es necesario agendar una cita previa para atencion presencial
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#acordeonContacto">
+                                <div class="accordion-body">
+                                    No es obligatorio, pero se recomienda para evitar esperas. Puedes agendar llamando a los numeros telefonicos proporcionados. En la COB, las atenciones sin cita son los martes y jueves de 14:00 a 17:00 horas.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Que documentos necesito para afiliarme a un sindicato
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#acordeonContacto">
+                                <div class="accordion-body">
+                                    Necesitas fotocopia de cedula de identidad, certificado de trabajo que acredite tu relacion laboral, dos fotografias tamaño carnet y llenar una ficha de afiliacion. El costo de afiliacion varia segun el sindicato, entre 50 y 100 bolivianos.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Donde puedo encontrar asesoria legal gratuita sobre derechos laborales
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#acordeonContacto">
+                                <div class="accordion-body">
+                                    La COB cuenta con un departamento legal gratuito para trabajadores afiliados. Tambien el Ministerio de Trabajo ofrece asesoria gratuita en sus oficinas departamentales. Los horarios de atencion son de lunes a viernes de 09:00 a 15:00 horas.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOTONES DE REDES SOCIALES -->
+        <section class="contenedor">
+            <div class="titulo-section">
+                <h1 class="titulo">Redes sociales de organizaciones laborales</h1>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="text-center p-4 rounded bg-light shadow-sm">
+                        <p class="mb-4 fs-5">Siguenos y contactanos a traves de nuestras redes oficiales</p>
+                        <div class="d-flex justify-content-center flex-wrap gap-3">
+                            <a href="#" class="btn btn-primary btn-lg" style="min-width: 140px;" target="_blank">
+                                Facebook
+                            </a>
+                            <a href="#" class="btn btn-info btn-lg text-white" style="min-width: 140px;" target="_blank">
+                                Twitter
+                            </a>
+                            <a href="#" class="btn btn-danger btn-lg" style="min-width: 140px;" target="_blank">
+                                Instagram
+                            </a>
+                            <a href="#" class="btn btn-dark btn-lg" style="min-width: 140px;" target="_blank">
+                                YouTube
+                            </a>
+                            <a href="#" class="btn btn-success btn-lg" style="min-width: 140px;" target="_blank">
+                                WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    <footer>
+        <div class="datos-personal">
+            <p>Diseñado por: Jhabneely Vargas Condori</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>

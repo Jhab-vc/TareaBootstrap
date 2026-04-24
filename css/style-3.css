@@ -1,0 +1,43 @@
+/* SECTION DERECHOS DE CADA PAIS */
+
+.derechosPais {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+.table {
+    color: #fff;
+}
+
+/* SECTION DERECHOS LABORALES*/
+
+.derechosLaborales {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+
+/* SECTION CASOS REALES */
+
+.casosReales {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+
+@media (min-width: 992px) {
+    .col-lg-2_4 { 
+        flex: 0 0 auto; width: 20%;
+    }
+}
+
+/* SECTION LISTA ORGANIZACIONES */
+
+.listaOrganizaciones {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
+
+/* SECTION ARTICULOS LEGALES */
+
+.articulosLegales {
+    background-color: rgb(29, 13, 0);
+    padding: 100px 5% 100px 5%;
+}
